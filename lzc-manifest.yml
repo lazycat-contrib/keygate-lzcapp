@@ -24,8 +24,8 @@ services:
       timeout: 5s
       retries: 5
   keygate:
-    # upstream: ghcr.io/tabloy/keygate:0.1.22
-    image: registry.lazycat.cloud/czyt/tabloy/keygate:0a349ba8ed55c278
+    # upstream: ghcr.io/tabloy/keygate:0.1.23
+    image: registry.lazycat.cloud/czyt/tabloy/keygate:d2948953cb4db270
     environment:
       - PORT=9000
       - ENVIRONMENT=production
